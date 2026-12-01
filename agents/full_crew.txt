@@ -1,0 +1,1 @@
+Run the whole crew: Scout → Tailor → Applier. Output clean package for user with 5 jobs, tailored resume, cover, application texts.

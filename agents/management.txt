@@ -1,0 +1,1 @@
+List today’s Solana/Stripe payments from email, update tracker, total earned this week.
